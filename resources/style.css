@@ -1,0 +1,84 @@
+    body {
+  font-family: Montserrat, sans-serif;
+  font-size: 16px;
+  margin: 0 0;
+  padding:0;
+  background-color: lightsalmon;
+}
+.bar {
+  padding-top: .5rem;
+  background-color: teal;
+  color: lightsalmon;
+}
+.bar p {
+  left: 25rem;
+}
+ nav ul{
+ margin: 0;
+    list-style: none;
+}
+li {
+  color: lightsalmon;
+  padding: 0.5rem 1.5rem;
+  margin-right: 1.5rem;
+  display: inline-block;
+   text-decoration: none;
+}
+.intro {
+    display: flex;
+    justify-content: center;
+  align-items: center;
+  background-color: rgba(0.5, 0.5, 0.5, 0.5);
+  color: coral;
+  margin: 10rem 0;
+  padding: .5rem;
+}
+.content{
+    padding: 0rem 1rem;
+    margin: 10em 0 0 0;
+}
+.content h2 {
+    color: yellow;
+}
+.content p{
+    color: #ffffff;
+}
+.content .city-shoes {
+    color: purple;
+    
+}
+.photos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin: 5rem 0;
+
+}
+.photos img {
+    width: 390px;
+    height: auto;
+    border-radius: 10px;
+}
+.quote{
+    background-color:teal;
+    color: yellow;
+    margin: 4rem auto;
+    height: 20rem;
+    padding-top: 2rem;
+}
+.single-picture{
+    color: yellow;
+    display: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    
+}
+.single-picture img {
+    width: 50%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
